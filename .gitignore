@@ -1,1 +1,6 @@
 /.venv-1
+
+# Local course and reference materials; not part of the recommender deliverable.
+/02_ML_Supervisado/
+/X-Model4Rec/
+/data-pipeline/CONTEXTO_PARA_NUEVA_CONVERSACION.md
