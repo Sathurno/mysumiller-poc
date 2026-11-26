@@ -1,0 +1,25 @@
+# Local source data and generated datasets
+/data/raw/*
+!/data/raw/.gitkeep
+/data/interim/
+/data/processed/*.parquet
+/data/processed/*.duckdb
+/data/processed/*.json
+/data/train/*.parquet
+/data/validation/*.parquet
+/data/test/*.parquet
+/data/split_manifest.json
+
+# Local Python and notebook state
+/.venv/
+__pycache__/
+*.egg-info/
+~$*.pptx
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Generated outputs are reviewed for size before publishing
+/reports/*.csv
+/reports/*.json
+/reports/figures/
